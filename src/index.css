@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0B0F14;
+  --color-ink-soft: #11161D;
+  --color-ink-line: #1E2530;
+  --color-parchment: #F3EFE6;
+  --color-parchment-dim: #C9C4B8;
+  --color-amber: #F2B84B;
+  --color-amber-dim: #B8862F;
+  --color-teal: #33C7B5;
+  --color-slate: #8A93A3;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-parchment);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-amber);
+  color: var(--color-ink);
+}
+
+/* light theme override — flips the semantic tokens site-wide */
+html.light {
+  --color-ink: #F3EFE6;
+  --color-ink-soft: #EAE4D6;
+  --color-ink-line: #DCD4C2;
+  --color-parchment: #14181F;
+  --color-parchment-dim: #4B4636;
+  --color-amber: #B8862F;
+  --color-slate: #5C6270;
+}
+html.light body {
+  background-color: var(--color-ink);
+  color: var(--color-parchment);
+}
+
+html.custom-cursor-active,
+html.custom-cursor-active * {
+  cursor: none !important;
+}
+
+
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--color-ink); }
+::-webkit-scrollbar-thumb { background: var(--color-ink-line); border-radius: 8px; }
+
+.mono { font-family: var(--font-mono); }
+.display { font-family: var(--font-display); }
+
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 3px;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 22s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none; }
+}
