@@ -23,80 +23,80 @@ export const skills = {
 
 export const blogPosts = [
   {
-    title: "Wiring Paystack Into a Full-Stack Store",
-    excerpt: "Notes from building B-Diva's Hair — handling payment initialization, webhook verification, and keeping order state in sync with MongoDB.",
+    title: "Building a Multi-Category Store with Redux Toolkit",
+    excerpt: "Notes from shopping.co structuring cart and product state across gadgets and clothing categories, backed by a Node/Express/MongoDB API.",
     date: 'Jan 2026',
     readTime: '5 min read',
-    tag: 'Payments',
+    tag: 'E-commerce',
   },
   {
-    title: "Debugging an AuthContext That Wouldn't Unwrap",
-    excerpt: "A real bug from NaboHub: the API response shape didn't match what the frontend expected, and how I tracked it down.",
+    title: "Wiring Google Maps Into a Real Estate Listing Flow",
+    excerpt: "A real integration from Yem Realty: pinning property locations on an interactive map and keeping listing data in sync with the backend.",
     date: 'Dec 2025',
     readTime: '4 min read',
-    tag: 'Debugging',
+    tag: 'Integration',
   },
   {
-    title: "Why I Chose Groq Over OpenAI for a Content Engine",
-    excerpt: "Speed and cost trade-offs from building an AI landing page generator meant to run at TikTok scale.",
+    title: "Consuming a Third-Party API End to End with Axios",
+    excerpt: "How CineView pulls live movie and TV data from The Movie Database request structure, error handling, and rendering real-time results.",
     date: 'Nov 2025',
     readTime: '6 min read',
-    tag: 'AI',
+    tag: 'API',
   },
   {
-    title: "From First Line of Code to Shipping AI Products",
-    excerpt: "A build log walkthrough — 2022 to now — of the stack changes and lessons behind each stage of getting here.",
+    title: "When You Don't Need a Framework",
+    excerpt: "Why AI Lucky Foundation was built with plain HTML, CSS, and Tailwind instead of React and when going framework-free is the right call.",
     date: 'Oct 2025',
-    readTime: '7 min read',
-    tag: 'Journey',
+    readTime: '5 min read',
+    tag: 'Fundamentals',
   },
 ]
 
 export const techMarquee = ['React', 'Next.js', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'Framer Motion', 'Vite', 'Groq', 'OpenAI', 'Paystack', 'Cloudinary', 'Git']
 
 export const projects = [
-  {
-    name: "B-Diva's Hair",
-    tag: 'E-commerce · Full Stack',
-    desc: 'A full-stack luxury hair e-commerce platform built for the Nigerian market, complete with an admin dashboard and Paystack payments.',
-    stack: ['React', 'Node.js', 'MongoDB', 'Paystack'],
-    link: 'https://your-live-url-or-github-repo.com', // <- replace with real link
-  },
-  {
-    name: 'NaboHub',
-    tag: 'Marketplace · Full Stack',
-    desc: 'A Nigerian community service marketplace connecting people to trusted local help — built on a React/Vite frontend and a Node/Express/MongoDB backend.',
-    stack: ['React', 'Vite', 'Tailwind', 'Express'],
-    link: 'https://your-live-url-or-github-repo.com', // <- replace with real link
-  },
+ {
+  name: 'shopping.co',
+  tag: 'E-commerce · Full Stack',
+  desc: 'A full-stack shopping platform spanning multiple categories gadgets and clothing alike with product search, cart, and a Node/Express/MongoDB backend powering it end to end.',
+  stack: ['React', 'Node.js', 'Express', 'MongoDB'],
+  link: 'https://e-commerce-kappa-three.vercel.app',
+},
+{
+  name: 'Yem Realty',
+  tag: 'Real Estate · Full Stack',
+  desc: 'A real estate platform for discovering properties in Ibadan, Nigeria — with a dedicated buyer/realtor onboarding flow, Google Maps property locations, and a Node/Express/MongoDB backend behind it.',
+  stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Google Maps API', 'Redux Toolkit'],
+  link: 'https://yem-realty.vercel.app',
+},
   {
     name: 'AI Landing Page Generator',
     tag: 'AI SaaS · Content Engine',
     desc: 'An AI-powered landing page generator built as both a viral content engine and a client-acquisition funnel, running on Groq for fast, free inference.',
     stack: ['React', 'Groq API', 'Node.js'],
-    link: 'https://your-live-url-or-github-repo.com', // <- replace with real link
+    link: 'https://landing-generator-bice-beta.vercel.app/', // <- replace with real link
   },
-  {
-    name: 'Adire Couture',
-    tag: 'Brand Site · Next.js',
-    desc: 'A luxury Nigerian menswear tailor site with a refined editorial feel — custom typography, gold accents, and a Next.js App Router build.',
-    stack: ['Next.js', 'App Router'],
-    link: 'https://your-live-url-or-github-repo.com', // <- replace with real link
-  },
-  {
-    name: 'Coming Soon',
-    tag: 'HTML · CSS · Tailwind',
-    desc: 'A new project built with plain HTML, CSS and Tailwind — details coming soon.',
-    stack: ['HTML', 'CSS', 'Tailwind'],
-    link: null,
-  },
-  {
-    name: 'Coming Soon',
-    tag: 'New Project',
-    desc: 'Another project slot, ready for whatever you build next.',
-    stack: ['TBD'],
-    link: null,
-  },
+ {
+  name: 'Bistro Bliss',
+  tag: 'Restaurant Site · React',
+  desc: 'A restaurant booking and menu site with a warm, editorial food-photography feel home, menu, blog, and table booking all built out as separate pages.',
+  stack: ['React', 'Vite', 'Tailwind CSS', 'React Router'],
+  link: 'https://food-website-sandy-phi.vercel.app',
+},
+ {
+  name: 'AI Lucky Foundation',
+  tag: 'Nonprofit Site · HTML/CSS',
+  desc: "A multi-page nonprofit site for a foundation focused on community development, dropdown navigation, an image carousel hero, and a donation call-to-action, built with plain HTML, CSS, and Tailwind, no JavaScript framework needed.",
+  stack: ['HTML5', 'CSS3', 'Tailwind CSS'],
+  link: 'https://papiloyaks.github.io/A.I-Lucky-Foundation/',
+},
+ {
+  name: 'CineView',
+  tag: 'Entertainment · Full Stack API',
+  desc: 'A movie and TV discovery app pulling live, up-to-date data from The Movie Database (TMDB) API browse trending titles, view posters, and get full details end-to-end from a real third-party endpoint.',
+  stack: ['React', 'Vite', 'Tailwind CSS', 'React Router', 'Axios', 'TMDB API'],
+  link: 'https://entertain-q5v6.onrender.com/',
+},
 ]
 
 export const services = [
